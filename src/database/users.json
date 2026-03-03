@@ -1,10 +1,18 @@
 [
   {
-    "id": 1772062917817,
-    "name": "Guilherme Guerra",
-    "email": "guilhermeguerrajf@gmail.com",
-    "password": "1234",
+    "id": 1772560545293,
+    "name": "admin",
+    "email": "admin@gmail.com",
+    "password": "admin",
     "role": "admin",
-    "createAt": 1772062917817
+    "createAt": 1772560545293
+  },
+  {
+    "id": 1772560618358,
+    "name": "User",
+    "email": "user@gmail.com",
+    "password": "user",
+    "role": "standard",
+    "createAt": 1772560618358
   }
 ]

@@ -1,0 +1,35 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <main>
+            <form id="auth-form">
+
+                <h2>Faça seu Login.</h2>
+
+                <label id="email" for="email">Email</label>
+                <input type="text" name="email" required />
+
+                <label for="password">Senha</label>
+                <input id="password" type="password" name="password" required />
+
+                <span id="passwordErro">Senha incorreta. Tente novamente ou clique em "Esqueci minha senha" para redefini-la. </span>
+
+                <a href="forgoutPassword/index.html">Esqueci minha senha</a>
+
+                <button type="submit" id="btnLogin">Entrar</button>
+
+                <a id="register" href="register/index.html">Não tenho uma conta</a>
+
+            </form>
+
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Register</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <main>
+            <form id="register-form">
+
+                <h2>Faça seu Registro</h2>
+
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" required />
+
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" required />
+
+                <label for="password">Senha</label>
+                <input id="password" type="password" name="password" required />
+
+                <label for="confirmPassword">Confirme sua senha</label>
+                <input id="confirmPassword" type="password" name="confirmPassword" required />
+
+                <span id="passwordErro">As senhas nao coincidem</span>
+
+                <button type="submit" id="btnRegister">Registrar</button>
+
+            </form>
+
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>

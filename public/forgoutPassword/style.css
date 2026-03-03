@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #e0e7eb 0%, #b4c1c9 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+
+main {
+    -webkit-box-reflect: below 2px linear-gradient(transparent, transparent, rgba(255, 255, 255, 0.15));
+}
+
+main {
+    background-color: rgba(255, 255, 255, 0.75); 
+    backdrop-filter: blur(12px);
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    width: 420px;
+    text-align: left;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+h2 {
+    color: #555;
+    font-weight: 500;
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 4px;
+    margin-left: 2px;
+}
+
+
+input {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+    font-size: 0.95rem;
+    color: #333;
+    outline: none;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+input:focus {
+    background-color: #fff;
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.15);
+}
+
+
+#passwordErro {
+    color: #ff5e5e;
+    font-size: 0.75rem;
+    display: none; 
+    margin-top: -5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+
+form button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #5599e6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 0.5rem;
+}
+
+form button:hover {
+    background-color: #4a90e2;
+    box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+    transform: translateY(-1px);
+}
+
+form button:active {
+    transform: scale(0.98);
+}

@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #e0e7eb 0%, #b4c1c9 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
+    padding: 4rem 2rem; 
+}
+
+
+.dashboard-mirror-wrapper {
+    -webkit-box-reflect: below 2px linear-gradient(transparent, transparent, rgba(255, 255, 255, 0.1));
+    width: 100%;
+    max-width: 1000px;
+}
+
+
+main {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    width: 100%;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    color: #666;
+}
+
+#user-name {
+    font-weight: 600;
+    color: #4a90e2;
+}
+
+
+h2 {
+    color: #444;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+}
+
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.user-table th {
+    text-align: left;
+    padding: 1rem;
+    color: #999;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #eee;
+}
+
+.user-table td {
+    padding: 1rem;
+    color: #555;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.role-badge {
+    background: #eef5ff;
+    color: #4a90e2;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+
+.btn {
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-info {
+    background-color: #eef5ff;
+    color: #4a90e2;
+}
+
+.btn-info:hover {
+    background-color: #4a90e2;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-danger {
+    background-color: #fff0f0;
+    color: #ff5e5e;
+}
+
+.btn-danger:hover {
+    background-color: #ff5e5e;
+    color: white;
+    transform: translateY(-2px);
+}

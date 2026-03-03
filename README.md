@@ -9,6 +9,13 @@ determinadas rotas.
 
 ------------------------------------------------------------------------
 
+![Login](./img/login.jpeg)
+![PainelAdmin](./img/paineladmin.jpeg)
+![PainelStandard](./img/painelstandard.jpeg)
+![Register](./img/register.jpeg)
+![forgout](./img/forgout.jpeg)
+
+
 ## 🚀 Tecnologias Utilizadas
 
 -   Node.js\
